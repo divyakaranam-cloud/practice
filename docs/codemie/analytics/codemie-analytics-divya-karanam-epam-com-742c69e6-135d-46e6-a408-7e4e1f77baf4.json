@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-19T06:38:06.828Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 18734,
+      "turns": 1,
+      "files": 0,
+      "netLines": 0,
+      "toolCallsTotal": 0,
+      "toolSuccessRate": 0,
+      "totalCostUSD": 0.66242,
+      "cacheReadCostUSD": 0,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [],
+    "estimatedModels": [],
+    "localModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "userEmail": "divya_karanam@epam.com",
+    "periodStart": "2026-11-19T06:16:57.612Z",
+    "periodEnd": "2026-11-19T06:17:16.346Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "742c69e6-135d-46e6-a408-7e4e1f77baf4",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "/claude-api",
+      "project": "C:\\LEARNAI\\MCPTools",
+      "branch": "HEAD",
+      "startTime": 1795069017612,
+      "durationMs": 18734,
+      "turns": 1,
+      "fileOps": 0,
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "linesModified": 0,
+      "netLines": 0,
+      "filesChanged": 0,
+      "filesWritten": 0,
+      "filesEdited": 0,
+      "toolCallsTotal": 0,
+      "toolCallsSuccess": 0,
+      "toolCallsFailure": 0,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "languages": [],
+      "tools": [],
+      "tokens": {
+        "input": 2,
+        "output": 280,
+        "cacheRead": 0,
+        "cacheCreation": 74574,
+        "cacheCreation1h": 74574,
+        "total": 74856
+      },
+      "costUSD": 0.66242,
+      "cacheReadCostUSD": 0,
+      "perModelCost": [
+        {
+          "model": "claude-opus-5-5",
+          "tokens": {
+            "input": 2,
+            "output": 280,
+            "cacheRead": 0,
+            "cacheCreation": 74574,
+            "cacheCreation1h": 74574,
+            "total": 74856
+          },
+          "costUSD": 0.66242,
+          "unpriced": false
+        }
+      ],
+      "hadLog": true,
+      "agentSessionFile": "C:\\Users\\KaranamDivya\\.claude\\projects\\C--LEARNAI-MCPTools\\f0ffb1fb-42c3-4863-9632-255713fa791b.jsonl",
+      "dispatches": [
+        {
+          "kind": "command",
+          "name": "claude-api",
+          "start": 1795069022371,
+          "durationMs": 0,
+          "id": "command:fa3d3297-7379-4c09-b74e-77ece4654ca0:0",
+          "ownerAgentId": "742c69e6-135d-46e6-a408-7e4e1f77baf4",
+          "relationshipStatus": "root",
+          "elapsedMs": 0,
+          "status": "completed",
+          "attributionStatus": "unavailable",
+          "attributionScope": "owner-window"
+        }
+      ],
+      "costSource": "native-estimate",
+      "costBasis": "standard-api-tokens",
+      "dispatchesComplete": true,
+      "rootOwnCostUSD": 0.6022,
+      "unlinkedCostUSD": 0,
+      "unlinkedAgentIds": [],
+      "observedEnd": 1795069036346,
+      "rootOwnTokens": {
+        "input": 2,
+        "output": 280,
+        "cacheRead": 0,
+        "cacheCreation": 74574,
+        "cacheCreation1h": 74574,
+        "total": 74856
+      },
+      "unlinkedTokens": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheCreation": 0,
+        "cacheCreation1h": 0,
+        "total": 0
+      },
+      "modelTimeline": [
+        {
+          "t": 1795069033679,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.66242,
+          "tokens": 74856
+        }
+      ],
+      "routedTurnsPct": 0,
+      "skillInvocations": [],
+      "agentInvocations": [],
+      "commandInvocations": [
+        {
+          "name": "claude-api",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0
+        }
+      ],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}

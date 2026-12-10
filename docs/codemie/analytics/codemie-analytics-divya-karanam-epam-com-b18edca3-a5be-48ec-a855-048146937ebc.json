@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-24T11:55:50.954Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 1386296,
+      "turns": 10,
+      "files": 5,
+      "netLines": 36,
+      "toolCallsTotal": 13,
+      "toolSuccessRate": 84.6,
+      "totalCostUSD": 0.54596256,
+      "cacheReadCostUSD": 0.08422656,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [],
+    "estimatedModels": [],
+    "localModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "userEmail": "divya_karanam@epam.com",
+    "periodStart": "2026-11-24T06:08:46.307Z",
+    "periodEnd": "2026-11-24T06:31:52.603Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "b18edca3-a5be-48ec-a855-048146937ebc",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "can you check if I have access to coinnect to db?",
+      "project": "C:\\LEARNAI\\MCPTools",
+      "branch": "HEAD",
+      "startTime": 1795500526307,
+      "durationMs": 1386296,
+      "turns": 10,
+      "fileOps": 5,
+      "linesAdded": 36,
+      "linesRemoved": 0,
+      "linesModified": 0,
+      "netLines": 36,
+      "filesChanged": 1,
+      "filesWritten": 1,
+      "filesEdited": 0,
+      "toolCallsTotal": 13,
+      "toolCallsSuccess": 11,
+      "toolCallsFailure": 2,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "languages": [
+        "markdown",
+        "typescript",
+        "json"
+      ],
+      "tools": [
+        {
+          "toolName": "Read",
+          "totalCalls": 4,
+          "successCount": 4,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "ToolSearch",
+          "totalCalls": 2,
+          "successCount": 2,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "mcp__chinook_mcp_server__chinookdb_execute_query",
+          "totalCalls": 2,
+          "successCount": 0,
+          "failureCount": 2,
+          "successRate": 0
+        },
+        {
+          "toolName": "Glob",
+          "totalCalls": 2,
+          "successCount": 2,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "mcp__chinook_mcp_server__Chinook_db_schema",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Grep",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Write",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        }
+      ],
+      "tokens": {
+        "input": 22,
+        "output": 3332,
+        "cacheRead": 382848,
+        "cacheCreation": 44129,
+        "cacheCreation1h": 44129,
+        "total": 430331
+      },
+      "costUSD": 0.54596256,
+      "cacheReadCostUSD": 0.08422656,
+      "perModelCost": [
+        {
+          "model": "claude-opus-5-5",
+          "tokens": {
+            "input": 22,
+            "output": 3332,
+            "cacheRead": 382848,
+            "cacheCreation": 44129,
+            "cacheCreation1h": 44129,
+            "total": 430331
+          },
+          "costUSD": 0.54596256,
+          "unpriced": false
+        }
+      ],
+      "hadLog": true,
+      "agentSessionFile": "C:\\Users\\KaranamDivya\\.claude\\projects\\C--LEARNAI-MCPTools\\4193af58-5256-4918-9003-80ea4600055f.jsonl",
+      "costSeries": [
+        {
+          "t": 1795501268177,
+          "cost": 0.28808560000000005,
+          "tokens": 32519
+        },
+        {
+          "t": 1795501270586,
+          "cost": 0.30150362,
+          "tokens": 65425
+        },
+        {
+          "t": 1795501283514,
+          "cost": 0.32951028000000004,
+          "tokens": 99645
+        },
+        {
+          "t": 1795501858343,
+          "cost": 0.3555754400000001,
+          "tokens": 135687
+        },
+        {
+          "t": 1795501877044,
+          "cost": 0.3928546600000001,
+          "tokens": 174669
+        },
+        {
+          "t": 1795501881224,
+          "cost": 0.4128966600000001,
+          "tokens": 214593
+        },
+        {
+          "t": 1795501890033,
+          "cost": 0.44410872000000007,
+          "tokens": 256243
+        },
+        {
+          "t": 1795501893708,
+          "cost": 0.4605728600000001,
+          "tokens": 298084
+        },
+        {
+          "t": 1795501906848,
+          "cost": 0.5036240000000001,
+          "tokens": 341732
+        },
+        {
+          "t": 1795501910045,
+          "cost": 0.5267444600000001,
+          "tokens": 385551
+        },
+        {
+          "t": 1795501912603,
+          "cost": 0.5459625600000001,
+          "tokens": 430331
+        }
+      ],
+      "costSource": "native-estimate",
+      "costBasis": "standard-api-tokens",
+      "dispatchesComplete": true,
+      "rootOwnCostUSD": 0.49632960000000004,
+      "unlinkedCostUSD": 0,
+      "unlinkedAgentIds": [],
+      "observedEnd": 1795501912603,
+      "rootOwnTokens": {
+        "input": 22,
+        "output": 3332,
+        "cacheRead": 382848,
+        "cacheCreation": 44129,
+        "cacheCreation1h": 44129,
+        "total": 430331
+      },
+      "unlinkedTokens": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheCreation": 0,
+        "cacheCreation1h": 0,
+        "total": 0
+      },
+      "modelTimeline": [
+        {
+          "t": 1795501268177,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.2880856,
+          "tokens": 32519
+        },
+        {
+          "t": 1795501270586,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.01341802,
+          "tokens": 32906
+        },
+        {
+          "t": 1795501283514,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.02800666,
+          "tokens": 34220
+        },
+        {
+          "t": 1795501858343,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.02606516,
+          "tokens": 36042
+        },
+        {
+          "t": 1795501877044,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.03727922,
+          "tokens": 38982
+        },
+        {
+          "t": 1795501881224,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.020042,
+          "tokens": 39924
+        },
+        {
+          "t": 1795501890033,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.03121206,
+          "tokens": 41650
+        },
+        {
+          "t": 1795501893708,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.01646414,
+          "tokens": 41841
+        },
+        {
+          "t": 1795501906848,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.04305114,
+          "tokens": 43648
+        },
+        {
+          "t": 1795501910045,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.02312046,
+          "tokens": 43819
+        },
+        {
+          "t": 1795501912603,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.0192181,
+          "tokens": 44780
+        }
+      ],
+      "routedTurnsPct": 0,
+      "skillInvocations": [],
+      "agentInvocations": [],
+      "commandInvocations": [],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}

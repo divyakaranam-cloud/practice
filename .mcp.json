@@ -1,0 +1,18 @@
+{
+    "mcpServers": {
+         "chinook_mcp_server":{
+            "command":"npx",
+            "args": ["tsx", "./src/mcpserver/dbmcpserver.ts"]
+        },
+       
+        "github":{
+                "type": "http",
+                "url" :"https://api.githubcopilot.com/mcp/",
+                "headers":{
+                    "Authorization":"Bearer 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"
+        }
+    }
+
+
+}
+}

@@ -1,0 +1,397 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-21T17:34:34.817Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 2965630,
+      "turns": 13,
+      "files": 1,
+      "netLines": 0,
+      "toolCallsTotal": 6,
+      "toolSuccessRate": 83.3,
+      "totalCostUSD": 0.49819946000000004,
+      "cacheReadCostUSD": 0.06949426000000002,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [],
+    "estimatedModels": [],
+    "localModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "userEmail": "divya_karanam@epam.com",
+    "periodStart": "2026-11-21T16:45:05.952Z",
+    "periodEnd": "2026-11-21T17:34:31.582Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "69a2a145-48bb-492a-a36a-695bb7a33ec4",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "I want to see how i can run two agents paralley and how worktrees are created?",
+      "project": "C:\\LEARNAI\\MCPTools",
+      "branch": "HEAD",
+      "startTime": 1795279505952,
+      "durationMs": 2965630,
+      "turns": 13,
+      "fileOps": 1,
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "linesModified": 0,
+      "netLines": 0,
+      "filesChanged": 0,
+      "filesWritten": 0,
+      "filesEdited": 0,
+      "toolCallsTotal": 6,
+      "toolCallsSuccess": 5,
+      "toolCallsFailure": 1,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "languages": [],
+      "tools": [
+        {
+          "toolName": "Agent",
+          "totalCalls": 2,
+          "successCount": 2,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "SubagentHandback",
+          "totalCalls": 2,
+          "successCount": 2,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Grep",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Bash",
+          "totalCalls": 1,
+          "successCount": 0,
+          "failureCount": 1,
+          "successRate": 0
+        }
+      ],
+      "tokens": {
+        "input": 34,
+        "output": 5449,
+        "cacheRead": 315883,
+        "cacheCreation": 35077,
+        "cacheCreation1h": 35077,
+        "total": 356443
+      },
+      "costUSD": 0.49819946000000004,
+      "cacheReadCostUSD": 0.06949426000000002,
+      "perModelCost": [
+        {
+          "model": "claude-opus-5-5",
+          "tokens": {
+            "input": 34,
+            "output": 5449,
+            "cacheRead": 315883,
+            "cacheCreation": 35077,
+            "cacheCreation1h": 35077,
+            "total": 356443
+          },
+          "costUSD": 0.49819946000000004,
+          "unpriced": false
+        }
+      ],
+      "hadLog": true,
+      "agentSessionFile": "C:\\Users\\KaranamDivya\\.claude\\projects\\C--LEARNAI-MCPTools\\8bfe96cf-c13a-4f65-abe7-8b2ed01e682b.jsonl",
+      "costSeries": [
+        {
+          "t": 1795279557794,
+          "cost": 0.0839586,
+          "tokens": 33721
+        },
+        {
+          "t": 1795279561912,
+          "cost": 0.2177758,
+          "tokens": 48717
+        },
+        {
+          "t": 1795279563377,
+          "cost": 0.26841936,
+          "tokens": 63732
+        },
+        {
+          "t": 1795279566769,
+          "cost": 0.29156622,
+          "tokens": 80281
+        },
+        {
+          "t": 1795279567631,
+          "cost": 0.32536064,
+          "tokens": 115429
+        },
+        {
+          "t": 1795279571952,
+          "cost": 0.33936385999999996,
+          "tokens": 132332
+        },
+        {
+          "t": 1795279579302,
+          "cost": 0.35912118,
+          "tokens": 168428
+        },
+        {
+          "t": 1795279582020,
+          "cost": 0.38772755999999997,
+          "tokens": 185109
+        },
+        {
+          "t": 1795279588349,
+          "cost": 0.40275664,
+          "tokens": 221868
+        },
+        {
+          "t": 1795279590061,
+          "cost": 0.42123378,
+          "tokens": 238974
+        },
+        {
+          "t": 1795279602981,
+          "cost": 0.45112232,
+          "tokens": 277318
+        },
+        {
+          "t": 1795279611009,
+          "cost": 0.46761836,
+          "tokens": 316365
+        },
+        {
+          "t": 1795279737265,
+          "cost": 0.49819946000000004,
+          "tokens": 356443
+        }
+      ],
+      "dispatches": [
+        {
+          "kind": "agent",
+          "name": "Explore",
+          "start": 1795279556380,
+          "durationMs": 1562,
+          "id": "toolu_bdrk_018L9WMjZTAQqsMsw3JVpcEW",
+          "ownerAgentId": "69a2a145-48bb-492a-a36a-695bb7a33ec4",
+          "agentId": "a42a7da6c06e8dffc",
+          "depth": 1,
+          "relationshipStatus": "resolved",
+          "acknowledgedAt": 1795279557942,
+          "observedEnd": 1795279571952,
+          "completedAt": 1795279574893,
+          "elapsedMs": 18513,
+          "status": "completed",
+          "costUSD": 0.1554248,
+          "inclusiveCostUSD": 0.1554248,
+          "attributionStatus": "exact",
+          "attributionScope": "own",
+          "tokens": {
+            "input": 6,
+            "output": 821,
+            "cacheRead": 31024,
+            "cacheCreation": 16597,
+            "cacheCreation1h": 16597,
+            "total": 48448
+          },
+          "inclusiveTokens": {
+            "input": 6,
+            "output": 821,
+            "cacheRead": 31024,
+            "cacheCreation": 16597,
+            "cacheCreation1h": 16597,
+            "total": 48448
+          },
+          "tools": [
+            {
+              "name": "Grep",
+              "calls": 1
+            },
+            {
+              "name": "SubagentHandback",
+              "calls": 1
+            }
+          ]
+        },
+        {
+          "kind": "agent",
+          "name": "Explore",
+          "start": 1795279557794,
+          "durationMs": 1586,
+          "id": "toolu_bdrk_01SnmMiUAndetychTQf7db5s",
+          "ownerAgentId": "69a2a145-48bb-492a-a36a-695bb7a33ec4",
+          "agentId": "a6ab6d6388a45efe8",
+          "depth": 1,
+          "relationshipStatus": "resolved",
+          "acknowledgedAt": 1795279559380,
+          "observedEnd": 1795279590061,
+          "completedAt": 1795279594003,
+          "elapsedMs": 36209,
+          "status": "completed",
+          "costUSD": 0.0888428,
+          "inclusiveCostUSD": 0.0888428,
+          "attributionStatus": "exact",
+          "attributionScope": "own",
+          "tokens": {
+            "input": 6,
+            "output": 1231,
+            "cacheRead": 40554,
+            "cacheCreation": 7011,
+            "cacheCreation1h": 7011,
+            "total": 48802
+          },
+          "inclusiveTokens": {
+            "input": 6,
+            "output": 1231,
+            "cacheRead": 40554,
+            "cacheCreation": 7011,
+            "cacheCreation1h": 7011,
+            "total": 48802
+          },
+          "tools": [
+            {
+              "name": "Bash",
+              "calls": 1
+            },
+            {
+              "name": "SubagentHandback",
+              "calls": 1
+            }
+          ]
+        }
+      ],
+      "costSource": "native-estimate",
+      "costBasis": "standard-api-tokens",
+      "dispatchesComplete": true,
+      "rootOwnCostUSD": 0.20864100000000002,
+      "unlinkedCostUSD": 0,
+      "unlinkedAgentIds": [],
+      "observedEnd": 1795282471582,
+      "rootOwnTokens": {
+        "input": 22,
+        "output": 3397,
+        "cacheRead": 244305,
+        "cacheCreation": 11469,
+        "cacheCreation1h": 11469,
+        "total": 259193
+      },
+      "unlinkedTokens": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheCreation": 0,
+        "cacheCreation1h": 0,
+        "total": 0
+      },
+      "modelTimeline": [
+        {
+          "t": 1795279557794,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.0839586,
+          "tokens": 33721
+        },
+        {
+          "t": 1795279561912,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.1338172,
+          "tokens": 14996
+        },
+        {
+          "t": 1795279563377,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.05064356,
+          "tokens": 15015
+        },
+        {
+          "t": 1795279566769,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.02314686,
+          "tokens": 16549
+        },
+        {
+          "t": 1795279567631,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.03379442,
+          "tokens": 35148
+        },
+        {
+          "t": 1795279571952,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.01400322,
+          "tokens": 16903
+        },
+        {
+          "t": 1795279579302,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.01975732,
+          "tokens": 36096
+        },
+        {
+          "t": 1795279582020,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.02860638,
+          "tokens": 16681
+        },
+        {
+          "t": 1795279588349,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.01502908,
+          "tokens": 36759
+        },
+        {
+          "t": 1795279590061,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.01847714,
+          "tokens": 17106
+        },
+        {
+          "t": 1795279602981,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.02988854,
+          "tokens": 38344
+        },
+        {
+          "t": 1795279611009,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.01649604,
+          "tokens": 39047
+        },
+        {
+          "t": 1795279737265,
+          "model": "claude-opus-5-5",
+          "costUSD": 0.0305811,
+          "tokens": 40078
+        }
+      ],
+      "routedTurnsPct": 0,
+      "skillInvocations": [],
+      "agentInvocations": [
+        {
+          "name": "Explore",
+          "totalCalls": 2,
+          "successCount": 2,
+          "failureCount": 0
+        }
+      ],
+      "commandInvocations": [],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}

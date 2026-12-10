@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp *)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "chinook mcp server",
+    "github"
+  ],
+  "enableAllProjectMcpServers": true
+}
